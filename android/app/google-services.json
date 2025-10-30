@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "862019225671",
+    "project_id": "city-guide-3d5f5",
+    "storage_bucket": "city-guide-3d5f5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:862019225671:android:8453b7dda1d820d57f0962",
+        "android_client_info": {
+          "package_name": "com.city.guide.city_guide"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDorJKNC5Bm_IcTZczfzLcbve3UW8cnbK4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
