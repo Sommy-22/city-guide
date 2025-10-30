@@ -50,8 +50,8 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDorJKNC5Bm_IcTZczfzLcbve3UW8cnbK4',
-    appId: '1:862019225671:android:8453b7dda1d820d57f0962',
+    apiKey: '',
+    appId: '',
     messagingSenderId: '862019225671',
     projectId: 'city-guide-3d5f5',
     storageBucket: 'city-guide-3d5f5.firebasestorage.app',
